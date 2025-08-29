@@ -1,7 +1,7 @@
 'use client'
 
 import { motion } from 'framer-motion'
-import { ArrowRight, CheckCircle, Clock, TrendingUp, Users, Zap } from 'lucide-react'
+import { ArrowRight, CheckCircle, Clock, TrendingUp, Users, Zap, MessageCircle } from 'lucide-react'
 
 export default function HeroSection() {
   const handleCTAClick = () => {

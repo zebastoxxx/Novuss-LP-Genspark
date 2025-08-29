@@ -1,12 +1,12 @@
 'use client'
 
 import { motion } from 'framer-motion'
-import { AlertTriangle, Clock, DollarSign, MessageSquareX, TrendingDown, Users } from 'lucide-react'
+import { AlertTriangle, Clock, DollarSign, MessageSquare, TrendingDown, Users } from 'lucide-react'
 
 export default function ProblemSection() {
   const problems = [
     {
-      icon: MessageSquareX,
+      icon: MessageSquare,
       title: "Pierdes clientes porque no alcanzas a responder todos los mensajes a tiempo",
       description: "Cada mensaje sin respuesta es una venta perdida. En el mundo digital actual, los clientes esperan respuestas inmediatas.",
       color: "text-red-600 bg-red-100"

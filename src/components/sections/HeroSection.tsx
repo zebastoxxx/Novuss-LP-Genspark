@@ -34,87 +34,27 @@ export default function HeroSection() {
         <div className="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
           {/* Left Column - Content */}
           <div className="text-center lg:text-left">
-            {/* Badge */}
-            <motion.div
-              initial={{ opacity: 0, y: 20 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ delay: 0.1 }}
-              className="inline-flex items-center space-x-2 bg-primary-100 text-primary-800 px-4 py-2 rounded-full text-sm font-medium mb-6"
-            >
-              <Zap className="w-4 h-4" />
-              <span>Oferta Especial: Solo primeros 10 clientes</span>
-            </motion.div>
-
             {/* Headline */}
             <motion.h1
-              initial={{ opacity: 0, y: 20 }}
+              initial={{ opacity: 0, y: 30 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ delay: 0.2 }}
-              className="text-4xl lg:text-6xl font-bold text-gray-900 leading-tight mb-6"
+              className="text-5xl lg:text-7xl font-bold text-gray-900 leading-tight mb-6"
             >
-              <span className="text-gradient">Más ventas</span> y{' '}
-              <span className="text-gradient">más tiempo libre</span>:{' '}
-              <br className="hidden lg:block" />
-              tu negocio crece incluso{' '}
-              <span className="bg-gradient-to-r from-primary-600 to-primary-800 bg-clip-text text-transparent">
-                mientras duermes
-              </span>
+              <span className="text-gradient">Más ventas.</span>
+              <br />
+              <span className="text-gradient">Más tiempo libre.</span>
             </motion.h1>
 
             {/* Subheadline */}
             <motion.p
-              initial={{ opacity: 0, y: 20 }}
+              initial={{ opacity: 0, y: 30 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ delay: 0.3 }}
-              className="text-xl text-gray-600 mb-8 leading-relaxed"
+              className="text-2xl text-gray-600 mb-12 leading-relaxed max-w-lg"
             >
-              Con <strong className="text-primary-700">AUTOMATE</strong>, tu agente omnicanal, 
-              atiendes WhatsApp, Instagram, Facebook y web de forma automática. 
-              Cierras más ventas 24/7, sin límite de conversaciones y sin contratar más personal.
+              Tu agente omnicanal que vende 24/7 mientras tú duermes.
             </motion.p>
-
-            {/* Social Proof Snippet */}
-            <motion.div
-              initial={{ opacity: 0, y: 20 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ delay: 0.4 }}
-              className="bg-white rounded-xl p-6 shadow-lg border border-gray-200 mb-8"
-            >
-              <div className="flex items-start space-x-4">
-                <div className="w-12 h-12 bg-primary-100 rounded-full flex items-center justify-center flex-shrink-0">
-                  <Users className="w-6 h-6 text-primary-700" />
-                </div>
-                <div>
-                  <p className="text-gray-700 italic mb-2">
-                    "Con AUTOMATE logramos responder a todos nuestros clientes sin contratar más personal. 
-                    Hoy cerramos más ventas y nuestro tiempo de gestión se redujo a la mitad."
-                  </p>
-                  <p className="text-sm font-semibold text-primary-700">
-                    — Otto Hernández, CEO de InterGo
-                  </p>
-                </div>
-              </div>
-            </motion.div>
-
-            {/* Offer Alert */}
-            <motion.div
-              initial={{ opacity: 0, scale: 0.95 }}
-              animate={{ opacity: 1, scale: 1 }}
-              transition={{ delay: 0.5 }}
-              className="bg-gradient-to-r from-orange-100 to-yellow-100 border-l-4 border-orange-400 p-4 rounded-lg mb-8"
-            >
-              <div className="flex items-center">
-                <div className="flex-shrink-0">
-                  <CheckCircle className="h-5 w-5 text-orange-400" />
-                </div>
-                <div className="ml-3">
-                  <p className="text-sm text-orange-700">
-                    <strong>🔥 Oferta especial:</strong> Instalación a <strong>$599.900 COP</strong> (precio regular $997.000). 
-                    Solo para los primeros 10 clientes.
-                  </p>
-                </div>
-              </div>
-            </motion.div>
 
             {/* CTA Button */}
             <motion.div
@@ -145,20 +85,92 @@ export default function HeroSection() {
               transition={{ delay: 0.4 }}
               className="relative"
             >
-              {/* Smartphone Mockup */}
+              {/* Floating Frame Container */}
               <div className="relative max-w-sm mx-auto">
-                <img
-                  src="/images/smartphone-automate-vertical.jpg"
-                  alt="AUTOMATE App - Gestión omnicanal en smartphone"
-                  className="w-full h-auto drop-shadow-2xl"
-                  loading="lazy"
-                />
+                {/* Neon Glow Frame */}
+                <div className="absolute -inset-4 rounded-3xl bg-gradient-to-r from-[#831e9b]/20 via-[#461155]/20 to-[#260c32]/20 blur-xl"></div>
+                <div className="absolute -inset-2 rounded-3xl bg-gradient-to-r from-[#831e9b]/30 via-[#461155]/30 to-[#260c32]/30 blur-lg"></div>
                 
+                {/* Floating Frame */}
+                <motion.div
+                  animate={{ 
+                    y: [-8, 8, -8],
+                    rotateY: [-2, 2, -2]
+                  }}
+                  transition={{ 
+                    duration: 6, 
+                    repeat: Infinity, 
+                    ease: "easeInOut" 
+                  }}
+                  className="relative bg-gradient-to-b from-white/90 to-gray-50/90 backdrop-blur-sm p-3 rounded-3xl shadow-2xl border border-white/50"
+                  style={{
+                    boxShadow: `
+                      0 25px 50px -12px rgba(131, 30, 155, 0.25),
+                      0 0 30px rgba(131, 30, 155, 0.1),
+                      inset 0 1px 0 rgba(255, 255, 255, 0.6)
+                    `
+                  }}
+                >
+                  {/* Inner Frame */}
+                  <div className="relative rounded-2xl overflow-hidden bg-gradient-to-b from-gray-900/5 to-gray-900/10 p-1">
+                    <img
+                      src="/images/smartphone-automate-vertical.jpg"
+                      alt="AUTOMATE App - Gestión omnicanal en smartphone"
+                      className="w-full h-auto rounded-xl"
+                      loading="lazy"
+                    />
+                    
+                    {/* Subtle Inner Neon Glow */}
+                    <div className="absolute inset-0 rounded-xl bg-gradient-to-t from-[#831e9b]/5 via-transparent to-[#461155]/5 pointer-events-none"></div>
+                  </div>
+                  
+                  {/* Floating Neon Lights */}
+                  <motion.div
+                    animate={{ opacity: [0.3, 0.8, 0.3] }}
+                    transition={{ duration: 3, repeat: Infinity, ease: "easeInOut" }}
+                    className="absolute -bottom-6 left-1/2 transform -translate-x-1/2 flex space-x-3"
+                  >
+                    <div className="w-2 h-2 rounded-full bg-[#831e9b] shadow-lg" style={{ boxShadow: '0 0 20px #831e9b' }}></div>
+                    <div className="w-2 h-2 rounded-full bg-[#461155] shadow-lg" style={{ boxShadow: '0 0 20px #461155' }}></div>
+                    <div className="w-2 h-2 rounded-full bg-[#260c32] shadow-lg" style={{ boxShadow: '0 0 20px #260c32' }}></div>
+                  </motion.div>
+                  
+                  {/* Ambient Light Particles */}
+                  <motion.div
+                    animate={{ 
+                      y: [-20, -40, -20],
+                      opacity: [0.2, 0.6, 0.2]
+                    }}
+                    transition={{ duration: 4, repeat: Infinity, ease: "easeInOut", delay: 0.5 }}
+                    className="absolute -top-8 left-1/4 w-1 h-1 rounded-full bg-[#831e9b]"
+                    style={{ boxShadow: '0 0 15px #831e9b' }}
+                  ></motion.div>
+                  
+                  <motion.div
+                    animate={{ 
+                      y: [-15, -35, -15],
+                      opacity: [0.3, 0.7, 0.3]
+                    }}
+                    transition={{ duration: 5, repeat: Infinity, ease: "easeInOut", delay: 1 }}
+                    className="absolute -top-6 right-1/3 w-1 h-1 rounded-full bg-[#461155]"
+                    style={{ boxShadow: '0 0 12px #461155' }}
+                  ></motion.div>
+                  
+                  <motion.div
+                    animate={{ 
+                      y: [-25, -45, -25],
+                      opacity: [0.1, 0.5, 0.1]
+                    }}
+                    transition={{ duration: 6, repeat: Infinity, ease: "easeInOut", delay: 1.5 }}
+                    className="absolute -top-10 right-1/4 w-1 h-1 rounded-full bg-[#260c32]"
+                    style={{ boxShadow: '0 0 18px #260c32' }}
+                  ></motion.div>
+                </motion.div>
                 {/* Floating Stats Cards */}
                 <motion.div
                   animate={{ y: [-10, 10, -10] }}
                   transition={{ duration: 4, repeat: Infinity, ease: "easeInOut" }}
-                  className="absolute -left-4 top-1/4 bg-white/95 backdrop-blur-sm p-4 rounded-xl shadow-xl border border-gray-200"
+                  className="absolute -left-8 top-1/4 bg-white/95 backdrop-blur-sm p-4 rounded-xl shadow-xl border border-gray-200 z-10"
                 >
                   <div className="flex items-center space-x-2 mb-2">
                     <TrendingUp className="w-5 h-5 text-green-600" />
@@ -171,7 +183,7 @@ export default function HeroSection() {
                 <motion.div
                   animate={{ y: [10, -10, 10] }}
                   transition={{ duration: 3, repeat: Infinity, ease: "easeInOut" }}
-                  className="absolute -right-4 top-2/3 bg-white/95 backdrop-blur-sm p-4 rounded-xl shadow-xl border border-gray-200"
+                  className="absolute -right-8 top-2/3 bg-white/95 backdrop-blur-sm p-4 rounded-xl shadow-xl border border-gray-200 z-10"
                 >
                   <div className="flex items-center space-x-2 mb-2">
                     <Clock className="w-5 h-5 text-blue-600" />

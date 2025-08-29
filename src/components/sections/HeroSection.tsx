@@ -138,43 +138,48 @@ export default function HeroSection() {
           </div>
 
           {/* Right Column - Visual */}
-          <div className="relative">
+          <div className="relative flex justify-center lg:justify-end">
             <motion.div
               initial={{ opacity: 0, scale: 0.8 }}
               animate={{ opacity: 1, scale: 1 }}
               transition={{ delay: 0.4 }}
               className="relative"
             >
-              {/* Main Dashboard Image */}
-              <div className="relative rounded-2xl overflow-hidden shadow-2xl border border-gray-200">
+              {/* Smartphone Mockup */}
+              <div className="relative max-w-sm mx-auto">
                 <img
-                  src="/images/dashboard-automate.jpg"
-                  alt="Dashboard AUTOMATE - Panel de control omnicanal"
-                  className="w-full h-auto"
+                  src="/images/smartphone-automate-vertical.jpg"
+                  alt="AUTOMATE App - Gestión omnicanal en smartphone"
+                  className="w-full h-auto drop-shadow-2xl"
                   loading="lazy"
                 />
-                {/* Stats overlay */}
-                <div className="absolute bottom-6 left-6 right-6">
-                  <div className="grid grid-cols-2 gap-4">
-                    <div className="bg-white/95 backdrop-blur-sm p-4 rounded-lg border border-gray-200 shadow-lg">
-                      <div className="flex items-center space-x-2 mb-2">
-                        <TrendingUp className="w-5 h-5 text-green-600" />
-                        <span className="text-sm font-medium text-green-800">Ventas</span>
-                      </div>
-                      <p className="text-2xl font-bold text-green-900">+187%</p>
-                      <p className="text-xs text-green-700">vs. mes anterior</p>
-                    </div>
-
-                    <div className="bg-white/95 backdrop-blur-sm p-4 rounded-lg border border-gray-200 shadow-lg">
-                      <div className="flex items-center space-x-2 mb-2">
-                        <Clock className="w-5 h-5 text-blue-600" />
-                        <span className="text-sm font-medium text-blue-800">Tiempo ahorrado</span>
-                      </div>
-                      <p className="text-2xl font-bold text-blue-900">8.5h</p>
-                      <p className="text-xs text-blue-700">por día</p>
-                    </div>
+                
+                {/* Floating Stats Cards */}
+                <motion.div
+                  animate={{ y: [-10, 10, -10] }}
+                  transition={{ duration: 4, repeat: Infinity, ease: "easeInOut" }}
+                  className="absolute -left-4 top-1/4 bg-white/95 backdrop-blur-sm p-4 rounded-xl shadow-xl border border-gray-200"
+                >
+                  <div className="flex items-center space-x-2 mb-2">
+                    <TrendingUp className="w-5 h-5 text-green-600" />
+                    <span className="text-sm font-medium text-green-800">Ventas</span>
                   </div>
-                </div>
+                  <p className="text-2xl font-bold text-green-900">+187%</p>
+                  <p className="text-xs text-green-700">vs. mes anterior</p>
+                </motion.div>
+
+                <motion.div
+                  animate={{ y: [10, -10, 10] }}
+                  transition={{ duration: 3, repeat: Infinity, ease: "easeInOut" }}
+                  className="absolute -right-4 top-2/3 bg-white/95 backdrop-blur-sm p-4 rounded-xl shadow-xl border border-gray-200"
+                >
+                  <div className="flex items-center space-x-2 mb-2">
+                    <Clock className="w-5 h-5 text-blue-600" />
+                    <span className="text-sm font-medium text-blue-800">Tiempo ahorrado</span>
+                  </div>
+                  <p className="text-2xl font-bold text-blue-900">8.5h</p>
+                  <p className="text-xs text-blue-700">por día</p>
+                </motion.div>
               </div>
 
               {/* Floating Elements */}

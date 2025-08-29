@@ -209,6 +209,22 @@ export default function HowItWorksSection() {
           </div>
         </motion.div>
 
+        {/* Process Visual */}
+        <motion.div
+          initial={{ opacity: 0, y: 30 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true }}
+          transition={{ duration: 0.6 }}
+          className="mb-16"
+        >
+          <img
+            src="/images/proceso-3-pasos.jpg"
+            alt="Infografía del proceso de implementación en 3 pasos"
+            className="w-full max-w-4xl mx-auto rounded-2xl shadow-lg"
+            loading="lazy"
+          />
+        </motion.div>
+
         {/* Timeline Visual */}
         <motion.div
           initial={{ opacity: 0, y: 30 }}

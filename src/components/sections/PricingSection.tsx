@@ -115,6 +115,16 @@ export default function PricingSection() {
             Normalmente, la instalación de AUTOMATE cuesta <strong>$997.000 COP</strong>
           </p>
 
+          {/* Plans Visual */}
+          <div className="mb-8">
+            <img
+              src="/images/planes-precios.jpg"
+              alt="Planes Esencial, Profesional y Corporativo de AUTOMATE"
+              className="w-full max-w-2xl mx-auto rounded-2xl shadow-lg"
+              loading="lazy"
+            />
+          </div>
+
           {/* Special Offer Banner */}
           <div className="bg-gradient-to-r from-orange-600 to-red-600 rounded-2xl p-8 text-white max-w-4xl mx-auto">
             <h3 className="text-2xl lg:text-3xl font-bold mb-4">

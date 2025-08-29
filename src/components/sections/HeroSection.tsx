@@ -22,12 +22,22 @@ export default function HeroSection() {
   }
 
   return (
-    <section className="relative min-h-screen flex items-center justify-center overflow-hidden bg-gradient-to-br from-gray-50 via-white to-purple-50">
-      {/* Background Elements */}
+    <section className="relative min-h-screen flex items-center justify-center overflow-hidden">
+      {/* Background Hero Image */}
+      <div className="absolute inset-0">
+        <img
+          src="/images/hero-banner-novuss.jpg"
+          alt="Novuss AI AUTOMATE - Fondo principal"
+          className="w-full h-full object-cover"
+          loading="eager"
+        />
+        <div className="absolute inset-0 bg-gradient-to-r from-black/60 via-black/40 to-purple-900/60"></div>
+      </div>
+
+      {/* Additional Background Elements */}
       <div className="absolute inset-0 overflow-hidden">
-        <div className="absolute -top-40 -right-40 w-80 h-80 bg-primary-600/10 rounded-full blur-3xl" />
-        <div className="absolute -bottom-40 -left-40 w-80 h-80 bg-primary-700/10 rounded-full blur-3xl" />
-        <div className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-96 h-96 bg-primary-500/5 rounded-full blur-3xl" />
+        <div className="absolute -top-40 -right-40 w-80 h-80 bg-primary-600/20 rounded-full blur-3xl" />
+        <div className="absolute -bottom-40 -left-40 w-80 h-80 bg-primary-700/20 rounded-full blur-3xl" />
       </div>
 
       <div className="container-custom relative z-10 pt-20 lg:pt-24">
@@ -50,13 +60,13 @@ export default function HeroSection() {
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ delay: 0.2 }}
-              className="text-4xl lg:text-6xl font-bold text-gray-900 leading-tight mb-6"
+              className="text-4xl lg:text-6xl font-bold text-white leading-tight mb-6"
             >
               <span className="text-gradient">Más ventas</span> y{' '}
               <span className="text-gradient">más tiempo libre</span>:{' '}
               <br className="hidden lg:block" />
               tu negocio crece incluso{' '}
-              <span className="bg-gradient-to-r from-primary-600 to-primary-800 bg-clip-text text-transparent">
+              <span className="bg-gradient-to-r from-yellow-300 to-orange-400 bg-clip-text text-transparent">
                 mientras duermes
               </span>
             </motion.h1>
@@ -66,7 +76,7 @@ export default function HeroSection() {
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ delay: 0.3 }}
-              className="text-xl text-gray-600 mb-8 leading-relaxed"
+              className="text-xl text-gray-200 mb-8 leading-relaxed"
             >
               Con <strong className="text-primary-700">AUTOMATE</strong>, tu agente omnicanal, 
               atiendes WhatsApp, Instagram, Facebook y web de forma automática. 
@@ -145,66 +155,35 @@ export default function HeroSection() {
               transition={{ delay: 0.4 }}
               className="relative"
             >
-              {/* Main Dashboard Mockup */}
-              <div className="bg-white rounded-2xl shadow-2xl p-8 border border-gray-200">
-                <div className="mb-6">
-                  <h3 className="text-xl font-bold text-gray-900 mb-2">Panel AUTOMATE</h3>
-                  <p className="text-gray-600">Gestión centralizada de todos tus canales</p>
-                </div>
+              {/* Main Dashboard Image */}
+              <div className="relative rounded-2xl overflow-hidden shadow-2xl border border-gray-200">
+                <img
+                  src="/images/dashboard-automate.jpg"
+                  alt="Dashboard AUTOMATE - Panel de control omnicanal"
+                  className="w-full h-auto"
+                  loading="lazy"
+                />
+                {/* Overlay with stats */}
+                <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent"></div>
+                <div className="absolute bottom-6 left-6 right-6">
+                  <div className="grid grid-cols-2 gap-4">
+                    <div className="bg-white/90 backdrop-blur-sm p-4 rounded-lg">
+                      <div className="flex items-center space-x-2 mb-2">
+                        <TrendingUp className="w-5 h-5 text-green-600" />
+                        <span className="text-sm font-medium text-green-800">Ventas</span>
+                      </div>
+                      <p className="text-2xl font-bold text-green-900">+187%</p>
+                      <p className="text-xs text-green-700">vs. mes anterior</p>
+                    </div>
 
-                {/* Stats Grid */}
-                <div className="grid grid-cols-2 gap-4 mb-6">
-                  <div className="bg-green-50 p-4 rounded-lg">
-                    <div className="flex items-center space-x-2 mb-2">
-                      <TrendingUp className="w-5 h-5 text-green-600" />
-                      <span className="text-sm font-medium text-green-800">Ventas</span>
+                    <div className="bg-white/90 backdrop-blur-sm p-4 rounded-lg">
+                      <div className="flex items-center space-x-2 mb-2">
+                        <Clock className="w-5 h-5 text-blue-600" />
+                        <span className="text-sm font-medium text-blue-800">Tiempo ahorrado</span>
+                      </div>
+                      <p className="text-2xl font-bold text-blue-900">8.5h</p>
+                      <p className="text-xs text-blue-700">por día</p>
                     </div>
-                    <p className="text-2xl font-bold text-green-900">+187%</p>
-                    <p className="text-xs text-green-700">vs. mes anterior</p>
-                  </div>
-
-                  <div className="bg-blue-50 p-4 rounded-lg">
-                    <div className="flex items-center space-x-2 mb-2">
-                      <Clock className="w-5 h-5 text-blue-600" />
-                      <span className="text-sm font-medium text-blue-800">Tiempo ahorrado</span>
-                    </div>
-                    <p className="text-2xl font-bold text-blue-900">8.5h</p>
-                    <p className="text-xs text-blue-700">por día</p>
-                  </div>
-                </div>
-
-                {/* Channel Status */}
-                <div className="space-y-3">
-                  <div className="flex items-center justify-between">
-                    <div className="flex items-center space-x-3">
-                      <div className="w-3 h-3 bg-green-500 rounded-full"></div>
-                      <span className="text-sm text-gray-700">WhatsApp</span>
-                    </div>
-                    <span className="text-xs text-green-600 font-medium">Activo 24/7</span>
-                  </div>
-                  
-                  <div className="flex items-center justify-between">
-                    <div className="flex items-center space-x-3">
-                      <div className="w-3 h-3 bg-green-500 rounded-full"></div>
-                      <span className="text-sm text-gray-700">Instagram</span>
-                    </div>
-                    <span className="text-xs text-green-600 font-medium">Activo 24/7</span>
-                  </div>
-
-                  <div className="flex items-center justify-between">
-                    <div className="flex items-center space-x-3">
-                      <div className="w-3 h-3 bg-green-500 rounded-full"></div>
-                      <span className="text-sm text-gray-700">Facebook</span>
-                    </div>
-                    <span className="text-xs text-green-600 font-medium">Activo 24/7</span>
-                  </div>
-
-                  <div className="flex items-center justify-between">
-                    <div className="flex items-center space-x-3">
-                      <div className="w-3 h-3 bg-green-500 rounded-full"></div>
-                      <span className="text-sm text-gray-700">Chat Web</span>
-                    </div>
-                    <span className="text-xs text-green-600 font-medium">Activo 24/7</span>
                   </div>
                 </div>
               </div>

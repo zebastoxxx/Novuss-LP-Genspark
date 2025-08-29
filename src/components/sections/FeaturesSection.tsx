@@ -148,9 +148,19 @@ export default function FeaturesSection() {
             <h3 className="text-2xl lg:text-3xl font-bold text-gray-900 mb-4">
               Todos tus canales en una sola plataforma
             </h3>
-            <p className="text-gray-600 max-w-2xl mx-auto">
+            <p className="text-gray-600 max-w-2xl mx-auto mb-8">
               AUTOMATE se integra perfectamente con los canales de comunicación más importantes para tu negocio
             </p>
+            
+            {/* Channels Visual */}
+            <div className="mb-8">
+              <img
+                src="/images/canales-integrados.jpg"
+                alt="WhatsApp, Instagram, Facebook y chat web integrados en AUTOMATE"
+                className="w-full max-w-4xl mx-auto rounded-2xl shadow-lg"
+                loading="lazy"
+              />
+            </div>
           </div>
 
           <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">

@@ -106,9 +106,12 @@ export default function SocialProofSection() {
                 </blockquote>
 
                 <div className="flex items-center space-x-4">
-                  <div className="w-16 h-16 bg-white/20 rounded-full flex items-center justify-center">
-                    <Building2 className="w-8 h-8" />
-                  </div>
+                  <img
+                    src="/images/ceo-intergo.jpg"
+                    alt="Otto Hernández, CEO de InterGo"
+                    className="w-16 h-16 rounded-full object-cover border-2 border-white/30"
+                    loading="lazy"
+                  />
                   <div>
                     <p className="text-xl font-bold">{testimonial.author}</p>
                     <p className="text-primary-200">

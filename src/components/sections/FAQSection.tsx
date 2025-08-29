@@ -147,6 +147,22 @@ export default function FAQSection() {
           </div>
         </div>
 
+        {/* FAQ Visual */}
+        <motion.div
+          initial={{ opacity: 0, y: 30 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true }}
+          transition={{ duration: 0.6 }}
+          className="text-center mt-16 mb-16"
+        >
+          <img
+            src="/images/faq-soporte.jpg"
+            alt="Soporte personalizado y FAQ de AUTOMATE"
+            className="w-full max-w-2xl mx-auto rounded-2xl shadow-lg"
+            loading="lazy"
+          />
+        </motion.div>
+
         {/* Contact CTA */}
         <motion.div
           initial={{ opacity: 0, y: 30 }}

@@ -151,6 +151,33 @@ export default function TransformationSection() {
           ))}
         </div>
 
+        {/* Success Visual */}
+        <motion.div
+          initial={{ opacity: 0, y: 30 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true }}
+          transition={{ duration: 0.6 }}
+          className="relative rounded-2xl overflow-hidden mb-16"
+        >
+          <img
+            src="/images/empresario-exitoso.jpg"
+            alt="Empresario exitoso y relajado viendo métricas de crecimiento"
+            className="w-full h-96 object-cover"
+            loading="lazy"
+          />
+          <div className="absolute inset-0 bg-gradient-to-r from-green-900/70 to-primary-900/70"></div>
+          <div className="absolute inset-0 flex items-center justify-center">
+            <div className="text-center text-white px-6">
+              <h3 className="text-3xl lg:text-4xl font-bold mb-4">
+                Tu futuro con AUTOMATE
+              </h3>
+              <p className="text-xl text-green-100">
+                Relajado, próspero y con tiempo para lo que realmente importa
+              </p>
+            </div>
+          </div>
+        </motion.div>
+
         {/* ROI Calculator Preview */}
         <motion.div
           initial={{ opacity: 0, y: 30 }}

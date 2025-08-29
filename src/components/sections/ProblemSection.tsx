@@ -93,6 +93,33 @@ export default function ProblemSection() {
           ))}
         </div>
 
+        {/* Visual Impact with Image */}
+        <motion.div
+          initial={{ opacity: 0, y: 30 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true }}
+          transition={{ duration: 0.6 }}
+          className="relative rounded-2xl overflow-hidden mb-16"
+        >
+          <img
+            src="/images/empresario-estresado.jpg"
+            alt="Empresario estresado por múltiples chats sin responder"
+            className="w-full h-96 object-cover"
+            loading="lazy"
+          />
+          <div className="absolute inset-0 bg-gradient-to-r from-red-900/80 to-red-700/80"></div>
+          <div className="absolute inset-0 flex items-center justify-center">
+            <div className="text-center text-white px-6">
+              <h3 className="text-3xl lg:text-4xl font-bold mb-4">
+                ¿Te sientes identificado?
+              </h3>
+              <p className="text-xl text-red-100">
+                Miles de empresarios viven este estrés diariamente
+              </p>
+            </div>
+          </div>
+        </motion.div>
+
         {/* Pain Point Statistics */}
         <motion.div
           initial={{ opacity: 0, y: 30 }}
